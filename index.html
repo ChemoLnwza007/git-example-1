@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อบอุ่น คาเฟ่ & เบเกอรี่ | อบสดใหม่ รสชาติพรีเมียมในทุกคำ</title>
+    <meta name="description"
+        content="สัมผัสประสบการณ์เบเกอรี่โฮมเมดสไตล์ฝรั่งเศสระดับพรีเมียม อบสดใหม่จากเตาทุกวันในบรรยากาศสุดอบอุ่น คาเฟ่เล็กๆ ที่พร้อมต้อนรับคุณด้วยใจ">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FontAwesome for beautiful icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+         HEADER & NAVIGATION
+         ========================================== -->
+    <header class="header">
+        <div class="container nav-container">
+            <!-- Brand Logo -->
+            <a href="index.html" class="logo" id="logo-brand">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo-icon">
+                    <path
+                        d="M3 10.5C3 7.46 5.46 5 8.5 5c1.47 0 2.8.58 3.79 1.52.2.19.51.19.71 0A5.51 5.51 0 0 1 16.8 5c3.04 0 5.5 2.46 5.5 5.5v5c0 1.93-1.57 3.5-3.5 3.5H6.5c-1.93 0-3.5-1.5-3.5-3.5v-5z" />
+                    <path d="M7 11h10" />
+                    <path d="M7 15h10" />
+                </svg>
+                <span>อบอุ่น <span style="font-weight: 300; font-size: 1.1rem; color: var(--text-muted);">Cafe &
+                        Bakery</span></span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active" id="nav-home">หน้าแรก</a>
+                <a href="about.html" class="nav-link" id="nav-about">เกี่ยวกับเรา</a>
+                <a href="contact.html" class="nav-link" id="nav-contact">ติดต่อเรา</a>
+            </nav>
+
+            <!-- CTA Actions -->
+            <div class="nav-cta">
+                <a href="contact.html" class="btn btn-outline" style="padding: 8px 20px; font-size: 0.85rem;"
+                    id="nav-btn-book">
+                    <i class="fa-regular fa-calendar-days"></i> จองโต๊ะล่วงหน้า
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <!-- Hero Content -->
+            <div class="hero-content">
+                <span class="badge"><i class="fa-solid fa-wand-magic-sparkles"></i> 100% Homemade Bakeries</span>
+                <h1 class="hero-title">
+                    สัมผัสความอบอุ่น<br>
+                    ผ่านกลิ่นกรุ่นของ <span>ขนมอบใหม่</span>
+                </h1>
+                <p class="hero-desc">
+                    ยินดีต้อนรับสู่ "อบอุ่น คาเฟ่" มุมพักผ่อนเล็กๆ
+                    ที่เราตั้งใจรังสรรค์ครัวซองต์และเบเกอรี่สไตล์ฝรั่งเศสแท้ๆ อบสดใหม่ร้อนๆ จากเตาทุกเช้า
+                    เลือกสรรเฉพาะวัตถุดิบชั้นเลิศเพื่อส่งต่อความสุขในทุกคำที่ได้ทาน
+                </p>
+                <div class="hero-buttons">
+                    <a href="#signature-menu" class="btn btn-primary" id="hero-btn-menu">
+                        <i class="fa-solid fa-cookie-bite"></i> ดูเมนูแนะนำ
+                    </a>
+                    <a href="about.html" class="btn btn-secondary" id="hero-btn-story">
+                        เรื่องราวของเรา
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Image Wrapper -->
+            <div class="hero-image-container">
+                <div class="hero-image-wrapper">
+                    <!-- Real generated AI Image -->
+                    <img src="images/hero_bakery.png" alt="บรรยากาศร้าน อบอุ่น คาเฟ่ ที่แสนสบายและอบอุ่น" width="600"
+                        height="480">
+                </div>
+                <!-- Dynamic floating Badge -->
+                <div class="hero-badge">
+                    <div class="hero-badge-icon">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+                    <div class="hero-badge-text">
+                        <h4>อบสดใหม่ทุกวัน</h4>
+                        <p>จากใจเบเกอร์มืออาชีพ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FEATURES / USP SECTION
+         ========================================== -->
+    <section class="section-padding" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge badge-green"><i class="fa-solid fa-heart"></i> ทำไมต้องเลือกเรา</span>
+                <h2 class="section-title">ความตั้งใจในทุกรายละเอียด</h2>
+                <p class="section-subtitle">เราเชื่อว่ารสชาติที่ดีมาจากความใส่ใจและความรักในการทำขนม นี่คือ 3
+                    สิ่งสำคัญที่ทำให้ "อบอุ่น" เป็นที่รักของทุกคน</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-wheat-awn feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">วัตถุดิบระดับพรีเมียม</h3>
+                    <p class="feature-desc">
+                        เราเลือกใช้เนยสดแท้และแป้งสาลีนำเข้าจากประเทศฝรั่งเศส ปราศจากไขมันทรานส์และวัตถุกันเสีย
+                        มั่นใจได้ในความปลอดภัยและคุณภาพที่เป็นเลิศ
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-fire-burner feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">อบใหม่ 3 รอบต่อวัน</h3>
+                    <p class="feature-desc">
+                        เพื่อให้ทุกคนได้รับขนมปังที่หอมกรุ่นและมีความกรอบนุ่มที่พอดี เราจึงแบ่งอบขนมปังวันละ 3 ช่วงเวลา:
+                        07:00, 11:30 และ 15:00 น.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-face-smile feature-icon"></i>
+                    </div>
+                    <h3 class="feature-title">บรรยากาศเหมือนอยู่บ้าน</h3>
+                    <p class="feature-desc">
+                        คาเฟ่ขนาดกะทัดรัดที่ตกแต่งสไตล์สแกนดิเนเวีย มีมุมถ่ายรูปที่นุ่มนวล พร้อมพนักงานที่เป็นกันเอง
+                        คอยดูแลต้อนรับด้วยรอยยิ้มที่อบอุ่น
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SIGNATURE MENU SECTION
+         ========================================== -->
+    <section class="section-padding" id="signature-menu">
+        <div class="container">
+            <div class="text-center">
+                <span class="badge"><i class="fa-solid fa-star"></i> เมนูแนะนำประจำฤดูกาล</span>
+                <h2 class="section-title">เมนูซิกเนเจอร์ที่ไม่ควรพลาด</h2>
+                <p class="section-subtitle">ลิ้มลองสูตรขนมอบที่เป็นเอกลักษณ์เฉพาะของร้านเรา
+                    พัฒนาและประณีตขึ้นมาเพื่อสร้างความฟินในทุกรสสัมผัส</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card">
+                    <div class="menu-image-container">
+                        <!-- Real AI image of croissant -->
+                        <img src="images/signature_croissant.png" alt="ครัวซองต์เนยสดฝรั่งเศส ซิกเนเจอร์">
+                        <span class="menu-tag"><i class="fa-solid fa-fire"></i> ขายดีที่สุด</span>
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3 class="menu-title">ครัวซองต์เนยสดฝรั่งเศส</h3>
+                            <span class="menu-price">฿85</span>
+                        </div>
+                        <p class="menu-desc">
+                            ซิกเนเจอร์ครัวซองต์ 27 ชั้นอันเป็นเอกลักษณ์ กรอบนอก นุ่มหนึบด้านใน หอมกลิ่นเนยแท้ระดับ AOP
+                            จากแคว้น Charentes-Poitou ชัดเจน
+                        </p>
+                        <div class="menu-footer">
+                            <span class="menu-rating">
+                                <i class="fa-solid fa-star menu-rating-star"></i> 4.9 (180+ รีวิว)
+                            </span>
+                            <a href="javascript:void(0);" onclick="orderItem('ครัวซองต์เนยสดฝรั่งเศส')"
+                                class="menu-action">
+                                สั่งซื้อทันที <i class="fa-solid fa-arrow-right-long"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="menu-card">
+                    <div class="menu-image-container">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&width=600&auto=format&fit=crop"
+                            alt="คลาสสิกโฮมเมด สคอน">
+                        <span class="menu-tag"><i class="fa-solid fa-leaf"></i> เมนูโปรด</span>
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3 class="menu-title">คลาสสิกสคอนเสิร์ฟคู่แยมสตรอว์เบอร์รี่</h3>
+                            <span class="menu-price">฿95</span>
+                        </div>
+                        <p class="menu-desc">
+                            สคอนเนยสดแท้สไตล์อังกฤษดั้งเดิม เนื้อสัมผัสร่วนนุ่มกำลังดี
+                            เสิร์ฟคู่กับคล็อตเต็ดครีมหอมมันและแยมสตรอว์เบอร์รี่โฮมเมดสูตรหวานน้อย
+                        </p>
+                        <div class="menu-footer">
+                            <span class="menu-rating">
+                                <i class="fa-solid fa-star menu-rating-star"></i> 4.8 (95+ รีวิว)
+                            </span>
+                            <a href="javascript:void(0);" onclick="orderItem('คลาสสิกสคอนเสิร์ฟคู่แยม')"
+                                class="menu-action">
+                                สั่งซื้อทันที <i class="fa-solid fa-arrow-right-long"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="menu-card">
+                    <div class="menu-image-container">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&width=600&auto=format&fit=crop"
+                            alt="ช็อกโกแลตฟัดจ์เค้ก">
+                        <span class="menu-tag"><i class="fa-solid fa-sparkles"></i> แนะนำ</span>
+                    </div>
+                    <div class="menu-details">
+                        <div class="menu-header">
+                            <h3 class="menu-title">ดับเบิ้ลช็อกโกแลตฟัดจ์เค้ก</h3>
+                            <span class="menu-price">฿110</span>
+                        </div>
+                        <p class="menu-desc">
+                            เค้กช็อกโกแลตเนื้อนุ่มชุ่มฉ่ำ
+                            สลับชั้นด้วยดาร์กช็อกโกแลตฟัดจ์ซอสรสชาติเข้มข้นนำเข้าจากเบลเยียม หวานพอดีๆ
+                            โดนใจคนรักช็อกโกแลตแน่นอน
+                        </p>
+                        <div class="menu-footer">
+                            <span class="menu-rating">
+                                <i class="fa-solid fa-star menu-rating-star"></i> 4.9 (120+ รีวิว)
+                            </span>
+                            <a href="javascript:void(0);" onclick="orderItem('ดับเบิ้ลช็อกโกแลตฟัดจ์เค้ก')"
+                                class="menu-action">
+                                สั่งซื้อทันที <i class="fa-solid fa-arrow-right-long"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         PROMOTION / BANNER SECTION
+         ========================================== -->
+    <section class="container">
+        <div class="promo">
+            <div class="promo-grid">
+                <div class="promo-text">
+                    <span class="badge badge-green"><i class="fa-solid fa-gift"></i> สมาชิกใหม่รับสิทธิ์พิเศษ</span>
+                    <h2>ต้อนรับเช้าวันใหม่ด้วยกลิ่นกาแฟหอมละมุน</h2>
+                    <p>สมัครสมาชิกกับ "อบอุ่น คาเฟ่" วันนี้ รับคูปองส่วนลด 15%
+                        สำหรับเครื่องดื่มทุกเมนูในการสั่งซื้อครั้งแรก หรือเลือกรับครัวซองต์เนยสดฟรี 1 ชิ้นเมื่อซื้อครบ
+                        200 บาทขึ้นไป</p>
+                </div>
+                <div class="promo-cta">
+                    <a href="javascript:void(0);" onclick="joinMembership()" class="btn btn-primary"
+                        style="background-color: var(--text-main); color: #FFFFFF;" id="promo-btn-join">
+                        <i class="fa-solid fa-user-plus"></i> สมัครสมาชิกฟรี
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- Brand Section -->
+            <div class="footer-brand">
+                <h3>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-primary-light);">
+                        <path
+                            d="M3 10.5C3 7.46 5.46 5 8.5 5c1.47 0 2.8.58 3.79 1.52.2.19.51.19.71 0A5.51 5.51 0 0 1 16.8 5c3.04 0 5.5 2.46 5.5 5.5v5c0 1.93-1.57 3.5-3.5 3.5H6.5c-1.93 0-3.5-1.5-3.5-3.5v-5z" />
+                        <path d="M7 11h10" />
+                        <path d="M7 15h10" />
+                    </svg>
+                    อบอุ่น <span>Cafe & Bakery</span>
+                </h3>
+                <p class="footer-desc">
+                    เราตั้งใจส่งต่อความอบอุ่นและความสดใหม่ผ่านเบเกอรี่ทุกชิ้น คาเฟ่เล็กๆ
+                    ที่คัดเลือกวัตถุดิบและบริการทุกคนด้วยหัวใจ
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-btn" aria-label="Line"><i class="fa-brands fa-line"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h4>เมนูนำทาง</h4>
+                <ul class="footer-links-list">
+                    <li><a href="index.html"><i class="fa-solid fa-chevron-right"
+                                style="font-size: 0.75rem; margin-right: 5px;"></i> หน้าแรก</a></li>
+                    <li><a href="about.html"><i class="fa-solid fa-chevron-right"
+                                style="font-size: 0.75rem; margin-right: 5px;"></i> เกี่ยวกับเรา</a></li>
+                    <li><a href="contact.html"><i class="fa-solid fa-chevron-right"
+                                style="font-size: 0.75rem; margin-right: 5px;"></i> ติดต่อสอบถาม / จองโต๊ะ</a></li>
+                </ul>
+            </div>
+
+            <!-- Subscribe Section -->
+            <div class="footer-subscribe">
+                <h4>รับข่าวสารและโปรโมชัน</h4>
+                <p>กรอกอีเมลของคุณเพื่อรับสิทธิพิเศษและข่าวสารเมนูเบเกอรี่ใหม่ๆ ก่อนใคร</p>
+                <form class="subscribe-form" onsubmit="event.preventDefault(); handleSubscribe();">
+                    <input type="email" placeholder="อีเมลของคุณ..." class="subscribe-input" required
+                        id="subscribe-email">
+                    <button type="submit" class="subscribe-btn" aria-label="Subscribe">
+                        <i class="fa-regular fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Bottom Copyright -->
+        <div class="container footer-bottom">
+            <p>&copy; 2026 อบอุ่น คาเฟ่ & เบเกอรี่ (Oab-Oon Cafe & Bakery). สงวนลิขสิทธิ์ทั้งหมด.</p>
+            <p>ออกแบบโดยพาร์ทเนอร์ไอเดียของคุณด้วยความอบอุ่น <i class="fa-solid fa-heart"
+                    style="color: var(--color-primary);"></i></p>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         INTERACTIVE JAVASCRIPT
+         ========================================== -->
+    <script>
+        // Mobile Navigation Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+
+            // Toggle hamburger icon animation
+            const spans = menuToggle.querySelectorAll('span');
+            if (menuToggle.classList.contains('active')) {
+                spans[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
+                spans[1].style.opacity = '0';
+                spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+            } else {
+                spans[0].style.transform = 'none';
+                spans[1].style.opacity = '1';
+                spans[2].style.transform = 'none';
+            }
+        });
+
+        // Test Interactive Functions
+        function orderItem(itemName) {
+            alert(`🧁 ขอขอบพระคุณที่สนใจร่วมฟินกับ "${itemName}"!\n\nนี่เป็นข้อมูลตัวอย่างจำลองบนหน้าเว็บไซต์ mockup หากคุณประทับใจดีไซน์นี้ สามารถนำไปพัฒนาระบบตะกร้าสินค้าต่อในอนาคตได้ทันทีครับ!`);
+        }
+
+        function joinMembership() {
+            const email = prompt("กรุณากรอกอีเมลของคุณเพื่อสมัครสมาชิกและรับโค้ดส่วนลด 15%:");
+            if (email) {
+                alert(`✨ สมัครสมาชิกสำเร็จ!\nเราได้จัดส่งโค้ดส่วนลด 15% ไปยังอีเมล: ${email} เรียบร้อยแล้วครับ\nขอบคุณที่ร่วมอบอุ่นไปด้วยกันกับเรา!`);
+            }
+        }
+
+        function handleSubscribe() {
+            const emailInput = document.getElementById('subscribe-email');
+            alert(`📧 ขอบคุณสำหรับการติดตามแคมเปญข่าวสารของเรา!\nระบบได้จำลองการส่งข้อมูลเรียบร้อยแล้วสำหรับที่อยู่: ${emailInput.value}`);
+            emailInput.value = '';
+        }
+    </script>
+</body>
+
+</html>

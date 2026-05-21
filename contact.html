@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา & จองโต๊ะล่วงหน้า | อบอุ่น คาเฟ่ & เบเกอรี่</title>
+    <meta name="description" content="ติดต่อ อบอุ่น คาเฟ่ & เบเกอรี่ จองโต๊ะล่วงหน้า เช็คเวลาเปิด-ปิด แผนที่ร้าน ช่องทางการโทร หรือสั่งขนมออนไลน์ง่ายๆ ผ่านฟอร์มติดต่อระดับพรีเมียมของเรา">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome for beautiful icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         HEADER & NAVIGATION
+         ========================================== -->
+    <header class="header">
+        <div class="container nav-container">
+            <!-- Brand Logo -->
+            <a href="index.html" class="logo" id="logo-brand">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo-icon">
+                    <path d="M3 10.5C3 7.46 5.46 5 8.5 5c1.47 0 2.8.58 3.79 1.52.2.19.51.19.71 0A5.51 5.51 0 0 1 16.8 5c3.04 0 5.5 2.46 5.5 5.5v5c0 1.93-1.57 3.5-3.5 3.5H6.5c-1.93 0-3.5-1.5-3.5-3.5v-5z"/>
+                    <path d="M7 11h10"/>
+                    <path d="M7 15h10"/>
+                </svg>
+                <span>อบอุ่น <span style="font-weight: 300; font-size: 1.1rem; color: var(--text-muted);">Cafe & Bakery</span></span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link" id="nav-home">หน้าแรก</a>
+                <a href="about.html" class="nav-link" id="nav-about">เกี่ยวกับเรา</a>
+                <a href="contact.html" class="nav-link active" id="nav-contact">ติดต่อเรา</a>
+            </nav>
+
+            <!-- CTA Actions -->
+            <div class="nav-cta">
+                <a href="contact.html" class="btn btn-outline" style="padding: 8px 20px; font-size: 0.85rem;" id="nav-btn-book">
+                    <i class="fa-regular fa-calendar-days"></i> จองโต๊ะล่วงหน้า
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         CONTACT HERO SECTION
+         ========================================== -->
+    <section class="contact-hero container">
+        <span class="badge"><i class="fa-solid fa-location-dot"></i> Get In Touch & Book A Table</span>
+        <h1 class="hero-title" style="font-size: 3rem; margin-top: 10px;">ติดต่อเรา & จองโต๊ะล่วงหน้า</h1>
+        <p class="hero-desc" style="margin: 20px auto 0; font-size: 1.1rem;">
+            เดินทางมาสัมผัสความอบอุ่นด้วยตัวเอง หรือจองที่นั่งล่วงหน้าเพื่อเตรียมฉลองเวลาพิเศษของคุณ
+        </p>
+    </section>
+
+    <!-- ==========================================
+         CONTACT & FORM SECTION
+         ========================================== -->
+    <section class="section-padding" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Sidebar Details -->
+                <div class="contact-sidebar">
+                    <!-- Info Card -->
+                    <div class="contact-card">
+                        <h3 class="contact-card-title"><i class="fa-solid fa-circle-info"></i> ข้อมูลการติดต่อ</h3>
+                        <div class="contact-info-list">
+                            <!-- Location -->
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <div class="contact-info-text">
+                                    <h5>ที่ตั้งร้าน</h5>
+                                    <p>49 ซอยสุขุมวิท 49 แขวงคลองตันเหนือ เขตวัฒนา กรุงเทพฯ 10110</p>
+                                </div>
+                            </div>
+                            <!-- Phone -->
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-info-text">
+                                    <h5>เบอร์โทรศัพท์</h5>
+                                    <p>02-123-4567, 089-765-4321</p>
+                                </div>
+                            </div>
+                            <!-- Line / Social -->
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-brands fa-line"></i></div>
+                                <div class="contact-info-text">
+                                    <h5>LINE Official Account</h5>
+                                    <p>@oabooncafe (มี @ ด้านหน้า)</p>
+                                </div>
+                            </div>
+                            <!-- Email -->
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="contact-info-text">
+                                    <h5>อีเมลสำหรับติดต่อธุรกิจ</h5>
+                                    <p>hello@oabooncafe.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hours Card -->
+                    <div class="contact-card">
+                        <h3 class="contact-card-title"><i class="fa-solid fa-clock"></i> เวลาเปิด-ปิดให้บริการ</h3>
+                        <table class="hours-table">
+                            <tr>
+                                <td>วันจันทร์ - วันพฤหัสบดี</td>
+                                <td>07:00 - 18:00 น.</td>
+                            </tr>
+                            <tr>
+                                <td>วันศุกร์</td>
+                                <td>07:00 - 20:00 น.</td>
+                            </tr>
+                            <tr class="hours-highlight">
+                                <td>วันเสาร์ - วันอาทิตย์</td>
+                                <td>08:00 - 21:00 น.</td>
+                            </tr>
+                            <tr style="color: var(--text-light);">
+                                <td>* วันหยุดนักขัตฤกษ์</td>
+                                <td>เปิดบริการปกติ (08:00 - 20:00)</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Booking / Contact Form -->
+                <div class="contact-form-container">
+                    <h3 class="contact-form-title">ส่งข้อความหาเราหรือจองโต๊ะ</h3>
+                    <p class="contact-form-desc">
+                        หากท่านต้องการจองโต๊ะ จัดงานปาร์ตี้เล็กๆ หรือสั่งเซ็ตเบเกอรี่จัดเลี้ยงล่วงหน้า สามารถกรอกแบบฟอร์มด้านล่างนี้ได้เลยครับ ทีมงานจะติดต่อกลับเพื่อยืนยันภายใน 2 ชั่วโมง
+                    </p>
+                    
+                    <form id="bookingForm" onsubmit="event.preventDefault(); handleFormSubmit();">
+                        <!-- Name Row -->
+                        <div class="form-group">
+                            <label class="form-label" for="sender-name"><i class="fa-regular fa-user"></i> ชื่อผู้ติดต่อ / จอง</label>
+                            <input type="text" id="sender-name" class="form-input" placeholder="ตัวอย่าง: คุณพิมพ์ชนก รักอร่อย" required>
+                        </div>
+                        
+                        <!-- Row 2: Phone & Email -->
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;" class="form-group">
+                            <div>
+                                <label class="form-label" for="sender-phone"><i class="fa-solid fa-phone" style="font-size: 0.85rem;"></i> เบอร์โทรติดต่อ</label>
+                                <input type="tel" id="sender-phone" class="form-input" placeholder="ตัวอย่าง: 089-XXX-XXXX" required>
+                            </div>
+                            <div>
+                                <label class="form-label" for="booking-type"><i class="fa-solid fa-clipboard-list" style="font-size: 0.85rem;"></i> ประเภทการติดต่อ</label>
+                                <select id="booking-type" class="form-input" style="height: 52px; padding: 12px 18px;" onchange="toggleBookingFields()">
+                                    <option value="จองโต๊ะทานที่ร้าน">จองโต๊ะทานที่ร้าน</option>
+                                    <option value="สอบถาม/สั่งซื้อล่วงหน้า">สอบถาม/สั่งซื้อล่วงหน้า</option>
+                                    <option value="ติดต่อจัดเลี้ยง/งานอีเวนต์">ติดต่อจัดเลี้ยง/งานอีเวนต์</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Row 3: Date & Guests (Visible conditionally or general) -->
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;" class="form-group" id="booking-details-row">
+                            <div>
+                                <label class="form-label" for="booking-date"><i class="fa-regular fa-calendar-check"></i> วันที่ต้องการเข้าใช้บริการ</label>
+                                <input type="date" id="booking-date" class="form-input" required value="2026-05-22">
+                            </div>
+                            <div>
+                                <label class="form-label" for="booking-guests"><i class="fa-solid fa-users"></i> จำนวนที่นั่ง (ท่าน)</label>
+                                <input type="number" id="booking-guests" class="form-input" min="1" max="20" value="2" required>
+                            </div>
+                        </div>
+
+                        <!-- Special Request -->
+                        <div class="form-group">
+                            <label class="form-label" for="sender-message"><i class="fa-regular fa-comment-dots"></i> รายละเอียดเพิ่มเติม / เมนูที่ต้องการระบุ</label>
+                            <textarea id="sender-message" class="form-input" placeholder="เช่น ต้องการโต๊ะติดหน้าต่างริมสวน, สั่งครัวซองต์เนยสด 5 ชิ้น, หรือมีเค้กสำหรับงานวันเกิด..."></textarea>
+                        </div>
+
+                        <!-- Action Button -->
+                        <button type="submit" class="btn btn-primary" style="width: 100%; height: 50px; font-size: 1.05rem;" id="form-submit-btn">
+                            <i class="fa-solid fa-paper-plane"></i> ส่งข้อมูลจองโต๊ะล่วงหน้า
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Premium Visual Map Mockup -->
+            <div class="map-container">
+                <div class="map-mock">
+                    <div class="map-mock-bg"></div>
+                    <!-- Vector Roads for visual premium wow look -->
+                    <div style="position: absolute; width: 4px; height: 100%; background-color: #FFFFFF; left: 50%; opacity: 0.8; z-index: 1;"></div>
+                    <div style="position: absolute; height: 4px; width: 100%; background-color: #FFFFFF; top: 40%; opacity: 0.8; z-index: 1;"></div>
+                    <div style="position: absolute; height: 4px; width: 100%; background-color: #FFFFFF; top: 75%; opacity: 0.8; z-index: 1; transform: rotate(-10deg);"></div>
+                    <div style="position: absolute; width: 120px; height: 120px; background-color: #CCD5AE; border-radius: 50%; top: 10%; left: 15%; opacity: 0.4; z-index: 0; display: flex; align-items: center; justify-content: center; color: var(--color-secondary-dark); font-size: 0.8rem; font-weight: 500;">สวนสาธารณะ</div>
+                    
+                    <!-- Map Pin -->
+                    <div class="map-mock-pin">
+                        <div class="map-pin-icon">
+                            <i class="fa-solid fa-location-pin"></i>
+                        </div>
+                        <div class="map-pin-card">
+                            <h4>อบอุ่น Cafe & Bakery</h4>
+                            <p><i class="fa-solid fa-star" style="color: #F5B041;"></i> 4.9 (ซอยสุขุมวิท 49)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- Brand Section -->
+            <div class="footer-brand">
+                <h3>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-primary-light);">
+                        <path d="M3 10.5C3 7.46 5.46 5 8.5 5c1.47 0 2.8.58 3.79 1.52.2.19.51.19.71 0A5.51 5.51 0 0 1 16.8 5c3.04 0 5.5 2.46 5.5 5.5v5c0 1.93-1.57 3.5-3.5 3.5H6.5c-1.93 0-3.5-1.5-3.5-3.5v-5z"/>
+                        <path d="M7 11h10"/>
+                        <path d="M7 15h10"/>
+                    </svg>
+                    อบอุ่น <span>Cafe & Bakery</span>
+                </h3>
+                <p class="footer-desc">
+                    เราตั้งใจส่งต่อความอบอุ่นและความสดใหม่ผ่านเบเกอรี่ทุกชิ้น คาเฟ่เล็กๆ ที่คัดเลือกวัตถุดิบและบริการทุกคนด้วยหัวใจ
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-btn" aria-label="Line"><i class="fa-brands fa-line"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h4>เมนูนำทาง</h4>
+                <ul class="footer-links-list">
+                    <li><a href="index.html"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; margin-right: 5px;"></i> หน้าแรก</a></li>
+                    <li><a href="about.html"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; margin-right: 5px;"></i> เกี่ยวกับเรา</a></li>
+                    <li><a href="contact.html"><i class="fa-solid fa-chevron-right" style="font-size: 0.75rem; margin-right: 5px;"></i> ติดต่อสอบถาม / จองโต๊ะ</a></li>
+                </ul>
+            </div>
+
+            <!-- Subscribe Section -->
+            <div class="footer-subscribe">
+                <h4>รับข่าวสารและโปรโมชัน</h4>
+                <p>กรอกอีเมลของคุณเพื่อรับสิทธิพิเศษและข่าวสารเมนูเบเกอรี่ใหม่ๆ ก่อนใคร</p>
+                <form class="subscribe-form" onsubmit="event.preventDefault(); handleSubscribe();">
+                    <input type="email" placeholder="อีเมลของคุณ..." class="subscribe-input" required id="subscribe-email">
+                    <button type="submit" class="subscribe-btn" aria-label="Subscribe">
+                        <i class="fa-regular fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Bottom Copyright -->
+        <div class="container footer-bottom">
+            <p>&copy; 2026 อบอุ่น คาเฟ่ & เบเกอรี่ (Oab-Oon Cafe & Bakery). สงวนลิขสิทธิ์ทั้งหมด.</p>
+            <p>ออกแบบโดยพาร์ทเนอร์ไอเดียของคุณด้วยความอบอุ่น <i class="fa-solid fa-heart" style="color: var(--color-primary);"></i></p>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         INTERACTIVE JAVASCRIPT
+         ========================================== -->
+    <script>
+        // Mobile Navigation Menu Toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+            
+            const spans = menuToggle.querySelectorAll('span');
+            if (menuToggle.classList.contains('active')) {
+                spans[0].style.transform = 'rotate(45deg) translate(6px, 6px)';
+                spans[1].style.opacity = '0';
+                spans[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+            } else {
+                spans[0].style.transform = 'none';
+                spans[1].style.opacity = '1';
+                spans[2].style.transform = 'none';
+            }
+        });
+
+        // Set default minimum date to today
+        const dateInput = document.getElementById('booking-date');
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.min = today;
+        dateInput.value = today;
+
+        // Toggle Fields based on Reservation/Contact Type
+        function toggleBookingFields() {
+            const bookingType = document.getElementById('booking-type').value;
+            const detailsRow = document.getElementById('booking-details-row');
+            const submitBtn = document.getElementById('form-submit-btn');
+            
+            if (bookingType === 'จองโต๊ะทานที่ร้าน') {
+                detailsRow.style.display = 'grid';
+                submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> ส่งข้อมูลจองโต๊ะล่วงหน้า';
+                document.getElementById('booking-date').required = true;
+                document.getElementById('booking-guests').required = true;
+            } else {
+                detailsRow.style.display = 'none';
+                submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> ส่งข้อความติดต่อเรา';
+                document.getElementById('booking-date').required = false;
+                document.getElementById('booking-guests').required = false;
+            }
+        }
+
+        // Form Submission Handler
+        function handleFormSubmit() {
+            const name = document.getElementById('sender-name').value;
+            const phone = document.getElementById('sender-phone').value;
+            const type = document.getElementById('booking-type').value;
+            const date = document.getElementById('booking-date').value;
+            const guests = document.getElementById('booking-guests').value;
+            const msg = document.getElementById('sender-message').value;
+
+            let responseText = '';
+            if (type === 'จองโต๊ะทานที่ร้าน') {
+                responseText = `🎉 สำเร็จแล้ว! ยืนยันการจองโต๊ะล่วงหน้า\n\nเรียนคุณ: ${name}\nเบอร์โทรศัพท์: ${phone}\n\nเราได้ทำการลงคิวเบื้องต้นเพื่อจองโต๊ะสำหรับจำนวน ${guests} ท่าน ในวันที่ ${date} เรียบร้อยแล้วครับ!\n\nเจ้าหน้าที่ของร้านจะทำการโทรศัพท์เพื่อยืนยันที่นั่งและเวลาที่แน่นอนอีกครั้งภายใน 2 ชั่วโมงครับ ขอบพระคุณครับ!`;
+            } else {
+                responseText = `✉️ ขอบคุณสำหรับการติดต่อเรา!\n\nข้อมูลของท่าน (ประเภท: ${type}) ได้ถูกส่งเข้าสู่ระบบแบบจำลองเรียบร้อยแล้ว\n\nทีมงานผู้ดูแลร้านอบอุ่นจะติดต่อกลับไปทางเบอร์โทร: ${phone} โดยเร็วที่สุดครับ!`;
+            }
+
+            alert(responseText);
+            
+            // Reset Form Fields
+            document.getElementById('sender-name').value = '';
+            document.getElementById('sender-phone').value = '';
+            document.getElementById('sender-message').value = '';
+        }
+
+        function handleSubscribe() {
+            const emailInput = document.getElementById('subscribe-email');
+            alert(`📧 ขอบคุณสำหรับการติดตามแคมเปญข่าวสารของเรา!\nระบบได้จำลองการส่งข้อมูลเรียบร้อยแล้วสำหรับที่อยู่: ${emailInput.value}`);
+            emailInput.value = '';
+        }
+    </script>
+</body>
+</html>
